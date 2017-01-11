@@ -7,3 +7,5 @@ Please note that you may not _necessarily_ use the exact same version of Karaf i
 1. When possible, always prefer OSGi superclasses/interfaces instead of Karaf-specific ones (this should apply in general to your source code, not only in OSGi 👼 ).
 
 2. Never define features using `${karaf.version}`. This binds your feature to a specific version and when someone else is trying to deploy it on a different version of Karaf it will fail.
+
+3. If your project offers Karaf Shell commands, make sure you have these in a separate bundle. Also, if you provide a feature for your project make sure you do not include the commands bundle into the feature.
