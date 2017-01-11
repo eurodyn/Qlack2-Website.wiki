@@ -5,4 +5,4 @@ All Qlack-* repos have a `master` and a `develop` branch abiding to the followin
 - We are more than happy to receive third-party contributions and we will try our best to review them and merge them in our repos ASAP. To submit your changes please fork the repo you intend to provide a commit for and submit a PR from your forked repo to the `develop` branch of the upstream project.
 
 # Frequently Asked Questions
-[Against which Karaf version is QLACK built?](faq:Against which Karaf version is QLACK built)
+[Against which Karaf version is QLACK built?](Against which Karaf version is QLACK built)
